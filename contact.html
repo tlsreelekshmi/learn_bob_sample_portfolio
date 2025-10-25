@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreelekshmi T L | Contact</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- This is the Contact page of your portfolio website -->
+    <!-- It contains a form for visitors to get in touch with you -->
+</head>
+<body>
+    <!-- Header section with navigation -->
+    <header>
+        <div class="logo">
+            <h1>Sreelekshmi T L</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Main content area -->
+    <main>
+        <!-- Contact header section -->
+        <section class="contact-header">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>Have a question or want to discuss potential opportunities? Fill out the form below or reach out directly through my contact information.</p>
+            </div>
+        </section>
+
+        <!-- Contact form section -->
+        <section class="contact-form">
+            <div class="container">
+                <div class="form-container">
+                    <!-- The form element with the id "contactForm" will be used in JavaScript for validation -->
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <!-- The required attribute enables basic HTML5 validation -->
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <!-- The email type provides basic email format validation -->
+                            <input type="email" id="email" name="email" placeholder="Your email address" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your message" rows="6" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact information section -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value">tlsreelekshmi7@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Location:</span>
+                        <span class="info-value">Kochi, India</span>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h4>Connect with me</h4>
+                        <div class="social-icons">
+                            <a href="https://github.com/tlsreelekshmi" class="social-icon">GitHub</a>
+                            <a href="http://linkedin.com/in/sreelekshmi-t-7999b31ba/" class="social-icon">LinkedIn</a>
+                            <a href="tel:9092017029" class="social-icon">Phone: 9092017029</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sreelekshmi T L. All rights reserved.</p>
+            <div class="social-links">
+                <!-- Placeholder for social media links -->
+                <a href="https://github.com/tlsreelekshmi" class="social-link">GitHub</a>
+                <a href="http://linkedin.com/in/sreelekshmi-t-7999b31ba/" class="social-link">LinkedIn</a>
+                <a href="mailto:tlsreelekshmi7@gmail.com" class="social-link">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript file link -->
+    <script src="js/script.js"></script>
+</body>
+</html>
